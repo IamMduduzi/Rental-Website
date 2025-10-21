@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <img
+            src="images/logo for house renta.png"
+            alt="Logo"
+            width="60"
+            height="50"
+          />
+        </div>
+
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+        <!-- Hamburger icon -->
+
+        <div class="nav-container" id="nav-container">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Service</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+          <button class="sign-in">Sign in</button>
+        </div>
+      </nav>
+    </header>
+
+    <section class="gallery-section">
+      <h2 class="gallery-title">Explore Our Rooms</h2>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="budget">Budget</button>
+        <button data-filter="standard">Standard</button>
+        <button data-filter="deluxe">Deluxe</button>
+        <button data-filter="luxury">Luxury</button>
+      </div>
+
+      <!-- Lightbox Grid Gallery -->
+      <div class="gallery-grid">
+        <a
+          href="images/Bathroom (3).avif"
+          data-lightbox="rooms"
+          data-title="Cozy Budget Room"
+        >
+          <img src="images/Bathroom (3).avif" alt="Room 1" />
+        </a>
+        <a
+          href="images/Bathroom (3).avif"
+          data-lightbox="rooms"
+          data-title="Spacious Family Room"
+        >
+          <img src="images/bedroom_standard.jpg" alt="Room 2" />
+        </a>
+        <a
+          href="images/Bathroom (3).avif"
+          data-lightbox="rooms"
+          data-title="Luxury Suite"
+        >
+          <img src="images/Bathroom_luxury.jpg" alt="Room 3" />
+        </a>
+        <a
+          href="images/Bathroom (3).avif"
+          data-lightbox="rooms"
+          data-title="Modern Studio"
+        >
+          <img src="images/Bedroom_budget.jpg" alt="Room 4" />
+        </a>
+        <a
+          href="images/Bathroom (3).avif"
+          data-lightbox="rooms"
+          data-title="Modern Studio"
+        >
+          <img src="images/Bathroom (8).jpg" alt="Room 4" />
+        </a>
+        <a
+          href="images/Bathroom (3).avif"
+          data-lightbox="rooms"
+          data-title="Modern Studio"
+        >
+          <img src="images/Lounge.avif" alt="Room 4" />
+        </a>
+        <a
+          href="images/Bathroom (3).avif"
+          data-lightbox="rooms"
+          data-title="Modern Studio"
+        >
+          <img src="images/standard.avif" alt="Room 4" />
+        </a>
+        <a
+          href="images/Bathroom (3).avif"
+          data-lightbox="rooms"
+          data-title="Modern Studio"
+        >
+          <img src="images/delux.webp" alt="Room 4" />
+        </a>
+        <a
+          href="images/Bathroom (3).avif"
+          data-lightbox="rooms"
+          data-title="Modern Studio"
+        >
+          <img src="images/Bathroom (3).avif" alt="Room 4" />
+        </a>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      // Filtering
+      const filterButtons = document.querySelectorAll(".filter-buttons button");
+      const galleryItems = document.querySelectorAll(".gallery-item");
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const filter = btn.getAttribute("data-filter");
+
+          galleryItems.forEach((item) => {
+            item.classList.remove("active");
+            if (filter === "all" || item.classList.contains(filter)) {
+              item.classList.add("active");
+            }
+          });
+        });
+      });
+
+      const toggle = document.getElementById("menu-toggle");
+      const navContainer = document.getElementById("nav-container");
+
+      toggle.addEventListener("click", () => {
+        navContainer.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

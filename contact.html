@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <img
+            src="images/logo for house renta.png"
+            alt="Logo"
+            width="60"
+            height="50"
+          />
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Service</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+       <div class="footer-section social-header">
+          <div class="header-icons">
+            <a
+              href="https://www.facebook.com/mduduzi.jobe.16"
+              target="_blank"
+              aria-label="Facebook"
+              class="facebook"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/YourProfile"
+              target="_blank"
+              aria-label="Instagram"
+              class="instagram"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://x.com/iamSihlee"
+              target="_blank"
+              aria-label="Twitter"
+              class="twitter"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a
+              href="www.linkedin.com/in/mduduzi-sithole-23617b1a5"
+              target="_blank"
+              aria-label="LinkedIn"
+              class="linkedin"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </div>
+      </nav>
+    </header>
+
+    <section class="contact-header">
+      <h1>Contact Us</h1>
+      <p>
+        Have questions or need assistance? We’re here to help you find the best
+        room for your needs.
+      </p>
+    </section>
+
+    <h2 style="text-align: center; margin-top: 1rem">
+      Book A Room Of Your Choice!!
+    </h2>
+    <form
+      class="booking-form"
+      action="mailto:bookings@findthebestroom.com"
+      method="post"
+      enctype="text/plain"
+    >
+      <input type="text" name="Full Name" placeholder="Full Name" required />
+      <input type="email" name="Email" placeholder="Email Address" required />
+      <input type="tel" name="Phone" placeholder="Phone Number" required />
+      <select name="Room Type" required>
+        <option value="">Select Room Type</option>
+        <option value="budget">Budget Room</option>
+        <option value="standard">Standard Room</option>
+        <option value="deluxe">Deluxe Room</option>
+        <option value="luxury">Luxury Suite</option>
+      </select>
+      <input type="date" name="Check-in" required />
+      <input type="date" name="Check-out" required />
+      <textarea
+        name="Message"
+        placeholder="Additional message (optional)"
+      ></textarea>
+      <button type="submit" class="book-now-btn">Book Now</button>
+    </form>
+
+    <div class="contact-info-contact">
+      <h3>Get in Touch</h3>
+      <p><strong>Email:</strong> bookings@findthebestroom.com</p>
+      <p><strong>Phone:</strong> +27 82 123 4567</p>
+      <p><strong>WhatsApp:</strong> +27 60 987 6543</p>
+      <p><strong>Website:</strong> <a href="#">www.findthebestroom.com</a></p>
+      <p>
+        <strong>Address:</strong> 123 Housing Lane, Johannesburg, South Africa
+      </p>
+    </div>
+
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3582.998650149452!2d28.04730511459425!3d-26.2041029834341!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9509ef1c7db6df%3A0x69e6d2b0b7e6fd12!2sJohannesburg%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1600000000000!5m2!1sen!2sza"
+        allowfullscreen=""
+        loading="lazy"
+      ></iframe>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox.min.js"></script>
+  </body>
+</html>
